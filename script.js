@@ -43,8 +43,7 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
     successMsg.textContent = 'Missatge enviat correctament!';
     successMsg.className = 'success';
     form.reset();
-  }).catch(function (err) {
-    console.error('EmailJS error:', err);
+  }).catch(function () {
     successMsg.textContent = "Error en enviar el missatge. Torna-ho a intentar.";
     successMsg.className = 'success error-msg';
   }).finally(function () {
